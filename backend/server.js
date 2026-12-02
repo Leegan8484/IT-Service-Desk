@@ -187,7 +187,7 @@ app.use((err, req, res, next) => {
 app.listen(PORT, "0.0.0.0", () => {
 
     console.log(
-        `IT Service Desk Backend running on port ${3000}`
+        `IT Service Desk Backend running on port ${PORT}`
     );
 
 });
